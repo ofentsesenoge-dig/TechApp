@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ArkDigital Vanta | Secure Digital Engineering</title>
+<meta name="description" content="ArkDigital Vanta provides enterprise-grade cybersecurity, web and mobile application development inspired by modern zero-trust principles.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --primary:#0a2213;
+  --primary-soft:#d1fae5;
+  --secondary:#065f46;
+  --accent:#16a34a;
+  --bg:#a7d1b4;
+  --card: #dfdfdf;
+  --border:#d1fae5;
+  --text:#065f46;
+  --muted:#011209;
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,system-ui,sans-serif}
+body{background:var(--bg);color:var(--text);line-height:1.65;scroll-behavior:smooth;transition:background .5s,color .5s}
+header{display:flex;justify-content:space-between;align-items:center;padding:24px 8%;background:var(--card);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10}
+nav a{margin-left:32px;text-decoration:none;color:var(--text);font-weight:500;transition:.3s}
+nav a:hover{color:var(--primary)}
+.btn{background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;padding:14px 30px;border-radius:10px;text-decoration:none;font-weight:600;box-shadow:0 10px 25px rgba(34,197,94,.25);transition:.3s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 15px 35px rgba(34,197,94,.35)}
+section{padding:120px 8%}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}
+.hero h1{font-size:3.4rem;line-height:1.08;letter-spacing:-.02em;opacity:0;transform:translateY(20px);animation:fadeUp 1s forwards .3s}
+.hero p{margin:28px 0;font-size:1.15rem;color:var(--muted);opacity:0;transform:translateY(20px);animation:fadeUp 1s forwards .6s}
+.hero .btn{opacity:0;transform:translateY(20px);animation:fadeUp 1s forwards .9s}
+.hero-box{background:linear-gradient(180deg,#f0fdf4,#d1fae5);border-radius:24px;padding:48px;border:1px solid var(--border);opacity:0;transform:translateY(20px);animation:fadeUp 1s forwards 1.2s;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:44px;box-shadow:0 10px 40px rgba(2,6,23,.06);transition:.3s;opacity:0;transform:translateY(20px)}
+.card:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 20px 50px rgba(2,6,23,.12)}
+.section-title{text-align:center;max-width:760px;margin:0 auto 80px;opacity:0;transform:translateY(20px);animation:fadeUp 1s forwards}
+.section-title h2{font-size:2.6rem;margin-bottom:14px;letter-spacing:-.01em}
+.section-title p{color:var(--muted);font-size:1.05rem}
+.pill{display:inline-block;background:var(--primary-soft);color:var(--primary);padding:8px 16px;border-radius:999px;font-weight:600;font-size:.85rem;margin-bottom:18px;opacity:0;transform:translateY(20px);animation:fadeUp 1s forwards}
+footer{background:var(--secondary);color:#fff;padding:80px 8%;text-align:center}
+footer p{opacity:.85}
+@keyframes fadeUp{to{opacity:1;transform:translateY(0)}}
+.logo{
+  font-size:1.8rem;
+  font-weight:800;
+  background:linear-gradient(135deg,#22c55e,#16a34a);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+  <strong class="logo">ArkDigital Vanta</strong>
+  <nav>
+    <a href="#hero">Home</a>
+    <a href="#services">Services</a>
+    <a href="#why">Why Us</a>
+    <a href="#process">Process</a>
+    <a href="#case-studies">Case Studies</a>
+    <a href="#contact" class="btn">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="hero">
+  <div>
+    <span class="pill">Enterprise-grade security & development</span>
+    <h1>Identity-driven security meets modern digital engineering</h1>
+    <p>ArkDigital Vanta helps organizations build secure web and mobile platforms using security-first architecture inspired by zero-trust principles.</p>
+    <a href="#contact" class="btn">Get Started</a>
+  </div>
+  <div class="hero-box">
+    <img src="images/arkpic.jpg" alt="Hero Image" style="width:100%;height:auto;border-radius:16px;">
+  </div>
+</section>
+
+<section id="services">
+  <div class="section-title">
+    <h2>Our Services</h2>
+    <p>Solutions designed with enterprise standards and startup agility</p>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <img src="images/cyber_attack_code_770x404.jpeg" alt="Cyber Security" style="width:100%;height:120px;object-fit:cover;border-radius:12px;margin-bottom:16px;">
+      <h3>Cyber Security</h3>
+      <p>Security assessments, secure architecture design, access control and risk mitigation aligned with modern best practices.</p>
+    </div>
+    <div class="card">
+      <img src="images/web development.jpeg" alt="Web Development" style="width:100%;height:120px;object-fit:cover;border-radius:12px;margin-bottom:16px;">
+      <h3>Web Development</h3>
+      <p>High-performance, SEO-optimized web platforms built for reliability, scale and maintainability.</p>
+    </div>
+    <div class="card">
+      <img src="images/mobileapp.jpg" alt="Mobile App" style="width:100%;height:120px;object-fit:cover;border-radius:12px;margin-bottom:16px;">
+      <h3>Mobile App Development</h3>
+      <p>Secure Android and cross-platform applications with cloud-ready backends.</p>
+    </div>
+    <div class="card">
+      <img src="images/cloudanddev.jpg" alt="Cloud & DevOps" style="width:100%;height:120px;object-fit:cover;border-radius:12px;margin-bottom:16px;">
+      <h3>Cloud & DevOps</h3>
+      <p>Deployment pipelines, monitoring, and infrastructure designed for security and uptime.</p>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="section-title">
+    <h2>Why ArkDigital Vanta</h2>
+    <p>Inspired by how leading security platforms operate</p>
+  </div>
+  <div class="grid">
+    <div class="card"><h3>Security by Design</h3><p>Security is integrated from the planning stage, not added later.</p></div>
+    <div class="card"><h3>Clear Communication</h3><p>We explain technical decisions in business-friendly language.</p></div>
+    <div class="card"><h3>Scalable Architecture</h3><p>Systems designed to grow with your organization.</p></div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="section-title">
+    <h2>How We Work</h2>
+    <p>A structured, transparent delivery process</p>
+  </div>
+  <div class="grid">
+    <div class="card"><h3>Discovery</h3><p>Understanding your goals, users, and security requirements.</p></div>
+    <div class="card"><h3>Architecture</h3><p>Designing systems aligned with zero-trust and best practices.</p></div>
+    <div class="card"><h3>Build</h3><p>Developing secure, maintainable applications.</p></div>
+    <div class="card"><h3>Launch & Support</h3><p>Deployment, monitoring, and ongoing improvement.</p></div>
+  </div>
+</section>
+
+<section id="case-studies">
+  <div class="section-title">
+    <h2>Case Studies</h2>
+    <p>Examples of real-world solutions</p>
+  </div>
+  <div class="grid">
+    <div class="card"><img src="images/Health.jpg" style="width:100%;height:180px;object-fit:cover;border-radius:12px;margin-bottom:16px;"><h3>Healthcare Queue System</h3><p>Secure patient management platform designed with privacy-first principles.</p></div>
+    <div class="card"><img src="images/Business.png" style="width:100%;height:180px;object-fit:cover;border-radius:12px;margin-bottom:16px;"><h3>Business Web Platform</h3><p>Enterprise-ready website with authentication and role-based access.</p></div>
+    <div class="card"><img src="images/service.png" style="width:100%;height:180px;object-fit:cover;border-radius:12px;margin-bottom:16px;"><h3>Mobile Service App</h3><p>Scalable mobile application with secure cloud integration.</p></div>
+  </div>
+</section>
+
+<section id="contact" style="background:var(--secondary);color:#fff;text-align:center;padding:120px 8%">
+  <h2 style="margin-bottom:16px">Let’s Build Securely</h2>
+  <p style="margin-bottom:32px;color:#d1fae5">Talk to ArkDigital Vanta about your next project</p>
+  <a href="mailto:arkdigitalv@gmail.com" class="btn">Contact Us</a>
+</section>
+
+<footer>
+  <p>© 2025 ArkDigital Vanta. Secure Digital Engineering.</p>
+</footer>
+
+<script>
+const cards = document.querySelectorAll('.card, .section-title, .pill, .hero h1, .hero p, .hero .btn, .hero-box');
+window.addEventListener('scroll', ()=>{
+  const triggerBottom = window.innerHeight * 0.85;
+  cards.forEach(card => {
+    const cardTop = card.getBoundingClientRect().top;
+    if(cardTop < triggerBottom){
+      card.style.opacity='1';
+      card.style.transform='translateY(0)';
+    }
+  });
+});
+</script>
+
+</body>
+</html>
